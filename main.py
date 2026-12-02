@@ -1,6 +1,9 @@
-from database.db import get_connection
+from database.db import get_connection, initialize_db, insert_into_banks
 
-conn = get_connection()
+initialize_db()
+insert_into_banks("Axis")
 
-print("Database connected!")
-conn.close()
+
+
+
+
