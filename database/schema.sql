@@ -1,5 +1,2 @@
 -- 1. Create Banks Table
-CREATE TABLE IF NOT EXISTS banks (
-    bank_id INTEGER PRIMARY KEY AUTOINCREMENT,
-    bank_name TEXT NOT NULL UNIQUE
-)
+

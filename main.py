@@ -1,7 +1,8 @@
-from database.db import get_connection, initialize_db, insert_into_banks
+from database.db import get_connection, insert_into_banks, create_table_banks
 
-initialize_db()
-insert_into_banks("Axis")
+conn = get_connection()
+create_table_banks(conn)
+insert_into_banks(conn, "Axis")
 
 
 
