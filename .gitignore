@@ -1,1 +1,5 @@
 Documentation
+finance.db
+finance.db-shm
+finance.db-wal
+__pycache__
