@@ -7,8 +7,9 @@ The Directory Structure is as follows
 FinMac/
     Documentation/
     database/
-        schema.sql
-        db.py
+        schema.sql # USed to store the whole schema
+        db.py # Used to perform operations on the scema like create it
+    main.py # main file that routes everything
     .gitignore
     finance.db
     README.md
