@@ -1,13 +1,24 @@
-from database.db import get_connection, initialize_db,list_all_tables, insert_into_banks, create_table_banks, delete_from_banks, print_table_contents
+from database.db import *
 
 conn = get_connection()
 
-#initialize_db(conn)
-list_all_tables(conn)
-create_table_banks(conn)
-#insert_into_banks(conn, "IndusInd")
-#delete_from_banks(conn,"PNB")
-print_table_contents(conn, "banks")
+try:
+    #initialize_db(conn)
+
+    #create_table_banks(conn)
+    #insert_into_banks(conn, "Cash")
+    #delete_from_banks(conn,"PNB")
+
+    #create_table_spend_grp_type(conn)
+    #insert_into_spend_grp_type(conn, "Permanent Savings")
+    
+
+    print_table_contents(conn, "spend_grp_type")
+    list_all_tables(conn)
+
+finally:
+    print("\n")
+    conn.close()
 
 
 
