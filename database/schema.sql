@@ -5,4 +5,4 @@ CREATE TABLE IF NOT EXISTS banks (
 );
 
 --2 Insert into Banks Table
-INSERT INTO banks (bank_name) Values ('Axis');
+INSERT INTO banks (bank_name) Values ('Axis'), ('SBI'), ('IndusInd');
